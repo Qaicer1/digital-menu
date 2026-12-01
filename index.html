@@ -316,11 +316,11 @@
         }
         .cat-chip {
             background: #fefaf5;
-            border: 1.5px solid #d4c0b0;
+            border: 1.5px solid #d4b0b0;
             padding: 0.5rem 1.2rem;
-            border-radius: 40px;
+            border-radius: 4cap;
             font-weight: 600;
-            font-size: 0.7rem;
+            font-size: 0.8rem;
             color: #5c3d2e;
             white-space: nowrap;
             cursor: pointer;
@@ -970,19 +970,21 @@
             cursor: zoom-in;
         }
         .img-lightbox {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.92);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 10000;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-            padding: 20px;
-            cursor: zoom-out;
-        }
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.271);        /* 👈 lighter overlay (was 0.92) */
+    backdrop-filter: blur(10px);             /* 👈 THE BLUR MAGIC ✨ */
+    -webkit-backdrop-filter: blur(10px);     /* 👈 for Safari / iOS */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease, backdrop-filter 0.3s ease;
+    padding: 20px;
+    cursor: zoom-out;
+}
         .img-lightbox.show {
             opacity: 1;
             visibility: visible;
@@ -1618,7 +1620,7 @@
                      data-name-it="Tajine di pollo con verdure" data-desc-it="Tajine di pollo con verdure."
                      data-name-pt="Tajine de Frango com Legumes" data-desc-pt="Tajine de frango com legumes."
                      data-price="17.00">
-                    <div class="item-img"><img src="" alt="Tajín de Pollo con Verduras" loading="lazy" /></div>
+                    <div class="item-img"><img src="images/Tajin pollo verdura.jpeg" alt="Tajín de Pollo con Verduras" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Tajín de pollo con verduras</div>
                         <div class="item-desc">Tajín de pollo con verduras.</div>
@@ -1696,7 +1698,7 @@
                         <button class="add-btn">Añadir</button>
                     </div>
                 </div>
-<div class="menu-item" data-id="cordero_horno_marrakech" 
+            <div class="menu-item" data-id="cordero_horno_marrakech" 
                       data-name-es="Cordero al horno Estilo Marrakech" data-desc-es="Cordero asado lentamente al horno con especias, acompañado de arroz blanco y verduras salteadas." 
                           data-name-en="Marrakech-Style Roasted Lamb" data-desc-en="Slow-roasted lamb with spices, served with white rice and sautéed vegetables." 
                        data-name-fr="Agneau Rôti à la Marrakchie" data-desc-fr="Agneau rôti lentement au four avec des épices, accompagné de riz blanc et de légumes sautés." 
@@ -2443,19 +2445,19 @@
 
                 <!-- 1. Copa de helado Las Palmeras -->
                 <div class="menu-item" data-id="copa_helado" 
-                     data-name-es="Copa de helado Las Palmeras" data-desc-es="Helado de pistacho y vainilla." 
-                     data-name-en="Las Palmeras Ice Cream" data-desc-en="Pistachio and vanilla ice cream." 
-                     data-name-fr="Coupe de glace Las Palmeras" data-desc-fr="Glace à la pistache et à la vanille." 
-                     data-name-ar="كوب آيس كريم لاس بالميراس" data-desc-ar="آيس كريم الفستق والفانيليا." 
-                     data-name-de="Las Palmeras Eisbecher" data-desc-de="Pistazien- und Vanilleeis."
-                     data-name-ru="Мороженое Las Palmeras" data-desc-ru="Фисташковое и ванильное мороженое."
-                     data-name-it="Coppa di gelato Las Palmeras" data-desc-it="Gelato al pistacchio e vaniglia."
-                     data-name-pt="Taça de Gelado Las Palmeras" data-desc-pt="Gelado de pistácio e baunilha."
+                     data-name-es="Copa de helado Las Palmeras" data-desc-es="Helado de pistacho, chocolate y vainilla." 
+                     data-name-en="Las Palmeras Ice Cream" data-desc-en="Pistachio, chocolate and vanilla ice cream." 
+                     data-name-fr="Coupe de glace Las Palmeras" data-desc-fr="Glace à la pistache, au chocolat et à la vanille." 
+                     data-name-ar="كوب آيس كريم لاس بالميراس" data-desc-ar="آيس كريم الفستق والشوكولاتة والفانيليا." 
+                     data-name-de="Las Palmeras Eisbecher" data-desc-de="Pistazien-, Schokoladen- und Vanilleeis."
+                     data-name-ru="Мороженое Las Palmeras" data-desc-ru="Фисташковое, шоколадное и ванильное мороженое."
+                     data-name-it="Coppa di gelato Las Palmeras" data-desc-it="Gelato al pistacchio, cioccolato e vaniglia."
+                     data-name-pt="Taça de Gelado Las Palmeras" data-desc-pt="Gelado de pistácio, chocolate e baunilha."
                      data-price="7.00">
                     <div class="item-img"><img src="images/HELADO LAS PALMERAS.jpeg" alt="Copa de helado Las Palmeras" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Copa de helado Las Palmeras</div>
-                        <div class="item-desc">Helado de pistacho y vainilla.</div>
+                        <div class="item-desc">Helado de pistacho, chocolate y vainilla.</div>
                         <div class="allergy-icons"><span class="allergy-icon">🥛 Lácteos</span><span class="allergy-icon">🌰 Frutos cáscara</span></div>
                     </div>
                     <div class="price-add">
@@ -2463,7 +2465,6 @@
                         <button class="add-btn">Añadir</button>
                     </div>
                 </div>
-
                 <!-- 2. Surtido de dulces árabes -->
                 <div class="menu-item" data-id="surtido" 
                      data-name-es="Surtido de dulces árabes (3 Uds.)" data-desc-es="Selección de 3 dulces árabes." 
