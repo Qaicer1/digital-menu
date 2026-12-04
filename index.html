@@ -4083,3 +4083,160 @@ document.getElementById('filterTabs').addEventListener('click', function(e) {
 </script>
 
 <!-- ▼▼▼ PASSWORD LOCK SYSTEM ▼▼▼ -->
+
+<style>
+    #nocheviejaMenuButton {
+        position: fixed;
+        z-index: 1100;
+        right: max(16px, calc((100vw - 480px) / 2 + 16px));
+        bottom: 82px;
+        border: 0;
+        border-radius: 999px;
+        padding: 12px 16px;
+        background: #5c3d2e;
+        color: #f7e7b0;
+        box-shadow: 0 4px 16px rgba(44, 24, 16, 0.28);
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.2;
+        cursor: pointer;
+    }
+
+    #nocheviejaMenuButton:focus-visible,
+    #nocheviejaMenuClose:focus-visible,
+    #nocheviejaMenuLink:focus-visible {
+        outline: 3px solid #d4a017;
+        outline-offset: 3px;
+    }
+
+    #nocheviejaMenuOverlay {
+        position: fixed;
+        z-index: 20000;
+        inset: 0;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 12px;
+        background: rgba(25, 16, 12, 0.78);
+    }
+
+    #nocheviejaMenuOverlay.is-open {
+        display: flex;
+    }
+
+    #nocheviejaMenuDialog {
+        display: flex;
+        flex-direction: column;
+        width: min(900px, 100%);
+        max-height: calc(100vh - 24px);
+        max-height: calc(100dvh - 24px);
+        overflow: hidden;
+        border-radius: 16px;
+        background: #faf6f0;
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+    }
+
+    #nocheviejaMenuHeader {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 16px;
+        color: #2c1810;
+    }
+
+    #nocheviejaMenuTitle {
+        font-size: 1.05rem;
+        font-weight: 700;
+    }
+
+    #nocheviejaMenuClose {
+        flex: 0 0 auto;
+        width: 40px;
+        height: 40px;
+        border: 0;
+        border-radius: 50%;
+        background: #eee3d7;
+        color: #2c1810;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    #nocheviejaMenuImage {
+        display: block;
+        align-self: center;
+        width: auto;
+        max-width: 100%;
+        max-height: calc(100vh - 150px);
+        max-height: calc(100dvh - 150px);
+        object-fit: contain;
+    }
+
+    #nocheviejaMenuLink {
+        padding: 10px 16px 14px;
+        color: #5c3d2e;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    @media (max-width: 600px) {
+        #nocheviejaMenuDialog {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        #nocheviejaMenuImage {
+            max-height: calc(100vh - 140px);
+            max-height: calc(100dvh - 140px);
+        }
+    }
+</style>
+
+<button id="nocheviejaMenuButton" type="button" aria-haspopup="dialog" aria-controls="nocheviejaMenuOverlay">
+    Menú Nochevieja
+</button>
+
+<div id="nocheviejaMenuOverlay" role="dialog" aria-modal="true" aria-labelledby="nocheviejaMenuTitle" aria-hidden="true">
+    <section id="nocheviejaMenuDialog">
+        <header id="nocheviejaMenuHeader">
+            <h2 id="nocheviejaMenuTitle">Menú de Nochevieja</h2>
+            <button id="nocheviejaMenuClose" type="button" aria-label="Cerrar menú">✕</button>
+        </header>
+        <img id="nocheviejaMenuImage" src="images/nochevieja.jpg" alt="Menú especial de Nochevieja 2026 de Las Palmeras">
+        <a id="nocheviejaMenuLink" href="images/nochevieja.jpg" target="_blank" rel="noopener">Abrir la imagen en una pestaña nueva</a>
+    </section>
+</div>
+
+<script>
+    (function () {
+        const button = document.getElementById('nocheviejaMenuButton');
+        const overlay = document.getElementById('nocheviejaMenuOverlay');
+        const closeButton = document.getElementById('nocheviejaMenuClose');
+
+        if (!button || !overlay || !closeButton) return;
+
+        function closeMenu() {
+            overlay.classList.remove('is-open');
+            overlay.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            button.focus();
+        }
+
+        button.addEventListener('click', function () {
+            overlay.classList.add('is-open');
+            overlay.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            closeButton.focus();
+        });
+
+        closeButton.addEventListener('click', closeMenu);
+        overlay.addEventListener('click', function (event) {
+            if (event.target === overlay) closeMenu();
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && overlay.classList.contains('is-open')) closeMenu();
+        });
+    })();
+</script>
