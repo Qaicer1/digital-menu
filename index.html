@@ -2798,7 +2798,7 @@
                                  data-note-pl="Podawane z sałatką i ryżem lub frytkami do wyboru." 
                                  data-note-tr="Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir." 
                                  data-note-uk="Подається з салатом та на вибір: рис або картопля фрі." 
-                                 style="font-family: 'Georgia', serif; font-size: 0.78em; color: #5a4a42; line-height: 1.35;">
+                                 style="font-family: 'Georgia', serif; font-size: 0.78em; color: #5a4a42; line-height: 1.35; font-weight: 900;">
                                 Acompañados de ensalda y arroz o patatas fritas a elegir.
                             </div>
                         </div>
@@ -2977,7 +2977,6 @@
 <!-- ─── NOTE TRANSLATION SCRIPT ─── -->
 <script>
 (function() {
-    // Function to update all notes based on the current language
     function updateAllNotes(lang) {
         document.querySelectorAll('.note-text').forEach(function(el) {
             var text = el.getAttribute('data-note-' + lang);
@@ -2987,19 +2986,14 @@
         });
     }
 
-    // 1. Listen for clicks on any language selector (broad selector, works with most setups)
     document.addEventListener('click', function(e) {
-        // Try to detect if the clicked element (or its parent) has a data-lang attribute or similar
         var langEl = e.target.closest('[data-lang], [data-language], .lang-switch, .language-selector, [href*="lang="], [onclick*="lang"]');
         if (langEl) {
-            // Give the site's own handler a moment to update the rest of the page
             setTimeout(function() {
-                // Try to get the active lang from common patterns
                 var lang = langEl.getAttribute('data-lang') || 
                            langEl.getAttribute('data-language') || 
                            langEl.getAttribute('value') || 
                            langEl.textContent.trim().toLowerCase().slice(0,2);
-                // Fallback: check URL query param
                 if (!lang || lang.length > 5) {
                     var params = new URLSearchParams(window.location.search);
                     lang = params.get('lang') || params.get('language') || 'es';
@@ -3009,8 +3003,6 @@
         }
     });
 
-    // 2. Also observe DOM changes: if the site's own translation logic changes the HTML lang attribute,
-    //    or if the title text changes (indicating a language switch), we update the note.
     var lastLang = document.documentElement.lang || 'es';
     var observer = new MutationObserver(function() {
         var currentLang = document.documentElement.lang || 'es';
@@ -3021,12 +3013,9 @@
     });
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
-    // 3. Expose a global helper for manual calls (optional, for debugging/integration)
     window.updateMenuNotes = updateAllNotes;
 
-    // 4. Initial run: try to detect language on page load
     var initialLang = document.documentElement.lang || 'es';
-    // If URL has a lang param, prefer it
     var urlParams = new URLSearchParams(window.location.search);
     if (urlParams.get('lang')) initialLang = urlParams.get('lang');
     updateAllNotes(initialLang);
