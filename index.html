@@ -2414,7 +2414,7 @@
                      data-name-tr="Fas Kefta Pizzası" data-desc-tr="Barbekü sosu, mozzarella, baharatlı dana kıyması ve karamelize soğan."
                      data-name-uk="Марокканська піца з кефтою" data-desc-uk="Соус барбекю, моцарела, пряний фарш та карамелізована цибуля."
                      data-price="15.00">
-                    <div class="item-img"><img src="images/pizza_kefta.jpeg" alt="Pizza Kefta marroquí" loading="lazy" /></div>
+                    <div class="item-img"><img src="images/PIZZA KEFTA.jpeg" alt="Pizza Kefta marroquí" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Pizza Kefta marroquí</div>
                         <div class="item-desc">Salsa barbacoa, mozzarella, ternera picada especiada y cebolla caramelizada.</div>
@@ -2766,33 +2766,71 @@
 
             <!-- ─── PLANCHA Y PARRILLA ─── -->
             <div class="menu-section" data-category="grill">
-                <div class="section-title" data-name-es="Plancha y Parrilla · Grill" data-name-en="Grill & Griddle" data-name-fr="Grill et Plancha" data-name-ar="مشاوي" data-name-de="Grill & Grillplatte" data-name-ru="Гриль и сковорода" data-name-it="Griglia e Piastra" data-name-pt="Grelhados" data-name-el="Σχάρας" data-name-zh="烧烤与铁板" data-name-zh-tw="燒烤與鐵板" data-name-ja="グリルと鉄板焼き" data-name-ko="그릴" data-name-hi="ग्रिल और तवा" data-name-nl="Grill & Bakplaat" data-name-pl="Grill i Płyta" data-name-tr="Izgara" data-name-uk="Гриль та сковорода"> Plancha y Parrilla · Grill</div>
-               
+                <!-- Title row with note next to it -->
+                <div class="section-header-row" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px;">
+                    <div class="section-title" data-name-es="Plancha y Parrilla · Grill" data-name-en="Grill & Griddle" data-name-fr="Grill et Plancha" data-name-ar="مشاوي" data-name-de="Grill & Grillplatte" data-name-ru="Гриль и сковорода" data-name-it="Griglia e Piastra" data-name-pt="Grelhados" data-name-el="Σχάρας" data-name-zh="烧烤与铁板" data-name-zh-tw="燒烤與鐵板" data-name-ja="グリルと鉄板焼き" data-name-ko="그릴" data-name-hi="ग्रिल और तवा" data-name-nl="Grill & Bakplaat" data-name-pl="Grill i Płyta" data-name-tr="Izgara" data-name-uk="Гриль та сковорода" style="flex-shrink: 0;"> Plancha y Parrilla · Grill</div>
+
+                    <!-- Arabic Pattern Note (next to title) -->
+                    <div class="arabic-pattern-note" style="flex: 1; max-width: 340px; padding: 8px 14px; text-align: center; border: 2px solid #c9a96a; border-radius: 8px; background: #fdf8ef; position: relative; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
+                        <!-- Corner ornaments -->
+                        <div style="position: absolute; top: 2px; left: 4px; color: #c9a96a; font-size: 12px; line-height: 1;">❧</div>
+                        <div style="position: absolute; top: 2px; right: 4px; color: #c9a96a; font-size: 12px; line-height: 1; transform: scaleX(-1);">❧</div>
+                        <div style="position: absolute; bottom: 2px; left: 4px; color: #c9a96a; font-size: 12px; line-height: 1; transform: scaleY(-1);">❧</div>
+                        <div style="position: absolute; bottom: 2px; right: 4px; color: #c9a96a; font-size: 12px; line-height: 1; transform: scale(-1);">❧</div>
+                        <!-- Inner border -->
+                        <div style="border: 1px solid #e0cfa4; padding: 4px 8px; border-radius: 4px;">
+                            <div class="note-text" 
+                                 data-note-es="Acompañados de ensalda y arroz o patatas fritas a elegir." 
+                                 data-note-en="Served with salad and your choice of rice or French fries" 
+                                 data-note-fr="Servi avec salade et riz ou frites au choix." 
+                                 data-note-ar="تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
+                                 data-note-de="Serviert mit Salat und Reis oder Pommes frites nach Wahl." 
+                                 data-note-ru="Подается с салатом и на выбор: рис или картофель фри." 
+                                 data-note-it="Servito con insalata e riso o patatine fritte a scelta." 
+                                 data-note-pt="Servido com salada e arroz ou batatas fritas à escolha." 
+                                 data-note-el="Σερβίρεται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν." 
+                                 data-note-zh="配沙拉和米饭或炸薯条（任选其一）。" 
+                                 data-note-zh-tw="配沙拉和米飯或炸薯條（任選其一）。" 
+                                 data-note-ja="サラダとライスまたはフライドポテト（お選びいただけます）付き。" 
+                                 data-note-ko="샐러드와 밥 또는 감자튀김 중 선택 가능." 
+                                 data-note-hi="सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।" 
+                                 data-note-nl="Geserveerd met salade en rijst of friet naar keuze." 
+                                 data-note-pl="Podawane z sałatką i ryżem lub frytkami do wyboru." 
+                                 data-note-tr="Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir." 
+                                 data-note-uk="Подається з салатом та на вибір: рис або картопля фрі." 
+                                 style="font-family: 'Georgia', serif; font-size: 0.78em; color: #5a4a42; line-height: 1.35;">
+                                Acompañados de ensalda y arroz o patatas fritas a elegir.
+                            </div>
+                        </div>
+                        <div style="margin-top: 4px; color: #c9a96a; font-size: 9px; letter-spacing: 4px;">✦ ✦ ✦</div>
+                    </div>
+                </div>
+
                 <!-- 1. Pinchitos Mixtos -->
                 <div class="menu-item" data-id="pinchitos_mixtos" 
-                     data-name-es="Pinchitos Mixtos" data-desc-es="Selección mixta de pinchitos a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir." 
-                     data-name-en="Mixed Grilled Skewers" data-desc-en="Mixed selection of grilled skewers. Served with salad and your choice of rice or French fries" 
-                     data-name-fr="Brochettes Mixtes" data-desc-fr="Sélection mixte de brochettes grillées. Servi avec salade et riz ou frites au choix." 
-                     data-name-ar="أسياخ مشكلة مشوية" data-desc-ar="تشكيلة من الأسياخ المشوية. تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
-                     data-name-de="Gemischte Spieße" data-desc-de="Gemischte Auswahl an gegrillten Spießen. Serviert mit Salat und Reis oder Pommes frites nach Wahl."
-                     data-name-ru="Смешанные шашлыки" data-desc-ru="Смешанный выбор шашлыков на гриле. Подается с салатом и на выбор: рис или картофель фри."
-                     data-name-it="Spiedini misti" data-desc-it="Selezione mista di spiedini alla griglia. Servito con insalata e riso o patatine fritte a scelta."
-                     data-name-pt="Espetadas Mistas" data-desc-pt="Seleção mista de espetadas grelhadas. Servido com salada e arroz ou batatas fritas à escolha."
-                     data-name-el="Μεικτά Σουβλάκια" data-desc-el="Μεικτή επιλογή ψητών σουβλακιών. Σερβίρεται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν."
-                     data-name-zh="混合烤肉串" data-desc-zh="混合烤肉串拼盘。配沙拉和米饭或炸薯条（任选其一）。"
-                     data-name-zh-tw="混合烤肉串" data-desc-zh-tw="混合烤肉串拼盤。配沙拉和米飯或炸薯條（任選其一）。"
-                     data-name-ja="ミックスグリル串" data-desc-ja="ミックスグリル串の盛り合わせ。サラダとライスまたはフライドポテト（お選びいただけます）付き。"
-                     data-name-ko="모둠 구이 꼬치" data-desc-ko="모둠 구이 꼬치. 샐러드와 밥 또는 감자튀김 중 선택 가능."
-                     data-name-hi="मिक्स्ड ग्रिल्ड स्क्यूअर्स" data-desc-hi="मिक्स्ड ग्रिल्ड स्क्यूअर्स। सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।"
-                     data-name-nl="Gemengde Spiesen" data-desc-nl="Gemengde selectie van gegrilde spiesen. Geserveerd met salade en rijst of friet naar keuze."
-                     data-name-pl="Mieszane Szaszłyki" data-desc-pl="Mieszany wybór szaszłyków z grilla. Podawane z sałatką i ryżem lub frytkami do wyboru."
-                     data-name-tr="Karışık Izgara Şiş" data-desc-tr="Karışık ızgara şiş seçkisi. Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir."
-                     data-name-uk="Мішані шашлики" data-desc-uk="Мішаний вибір шашликів на грилі. Подається з салатом та на вибір: рис або картопля фрі."
+                     data-name-es="Pinchitos Mixtos" data-desc-es="Selección mixta de pinchitos a la parrilla." 
+                     data-name-en="Mixed Grilled Skewers" data-desc-en="Mixed selection of grilled skewers." 
+                     data-name-fr="Brochettes Mixtes" data-desc-fr="Sélection mixte de brochettes grillées." 
+                     data-name-ar="أسياخ مشكلة مشوية" data-desc-ar="تشكيلة من الأسياخ المشوية." 
+                     data-name-de="Gemischte Spieße" data-desc-de="Gemischte Auswahl an gegrillten Spießen."
+                     data-name-ru="Смешанные шашлыки" data-desc-ru="Смешанный выбор шашлыков на гриле."
+                     data-name-it="Spiedini misti" data-desc-it="Selezione mista di spiedini alla griglia."
+                     data-name-pt="Espetadas Mistas" data-desc-pt="Seleção mista de espetadas grelhadas."
+                     data-name-el="Μεικτά Σουβλάκια" data-desc-el="Μεικτή επιλογή ψητών σουβλακιών."
+                     data-name-zh="混合烤肉串" data-desc-zh="混合烤肉串拼盘。"
+                     data-name-zh-tw="混合烤肉串" data-desc-zh-tw="混合烤肉串拼盤。"
+                     data-name-ja="ミックスグリル串" data-desc-ja="ミックスグリル串の盛り合わせ。"
+                     data-name-ko="모둠 구이 꼬치" data-desc-ko="모둠 구이 꼬치."
+                     data-name-hi="मिक्स्ड ग्रिल्ड स्क्यूअर्स" data-desc-hi="मिक्स्ड ग्रिल्ड स्क्यूअर्स।"
+                     data-name-nl="Gemengde Spiesen" data-desc-nl="Gemengde selectie van gegrilde spiesen."
+                     data-name-pl="Mieszane Szaszłyki" data-desc-pl="Mieszany wybór szaszłyków z grilla."
+                     data-name-tr="Karışık Izgara Şiş" data-desc-tr="Karışık ızgara şiş seçkisi."
+                     data-name-uk="Мішані шашлики" data-desc-uk="Мішаний вибір шашликів на грилі."
                      data-price="19.50">
                     <div class="item-img"><img src="images/PINCHITOS MICTOS.jpeg" alt="Pinchitos Mixtos" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Pinchitos Mixtos</div>
-                        <div class="item-desc">Selección mixta de pinchitos a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir. Served with salad and your choice of rice or French fries</div>
+                        <div class="item-desc">Selección mixta de pinchitos a la parrilla.</div>
                         <div class="allergy-icons"></div>
                     </div>
                     <div class="price-add">
@@ -2803,29 +2841,29 @@
 
                 <!-- 2. Chuletas de Cordero a la Plancha -->
                 <div class="menu-item" data-id="chuletas_cordero" 
-                     data-name-es="Chuletas de Cordero a la Plancha" data-desc-es="Chuletas de cordero a la plancha. Acompañados de ensalda y arroz o patatas fritas a elegir." 
-                     data-name-en="Grilled Lamb Chops" data-desc-en="Grilled lamb chops. Served with salad and your choice of rice or French fries" 
-                     data-name-fr="Côtelettes d'Agneau Grillées" data-desc-fr="Côtelettes d'agneau grillées. Servi avec salade et riz ou frites au choix." 
-                     data-name-ar="ريش لحم الضأن المشوية" data-desc-ar="ريش لحم الضأن المشوية. تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
-                     data-name-de="Gegrillte Lammkoteletts" data-desc-de="Gegrillte Lammkoteletts. Serviert mit Salat und Reis oder Pommes frites nach Wahl."
-                     data-name-ru="Жареные бараньи отбивные" data-desc-ru="Жареные бараньи отбивные. Подается с салатом и на выбор: рис или картофель фри."
-                     data-name-it="Costolette di agnello alla griglia" data-desc-it="Costolette di agnello alla griglia. Servito con insalata e riso o patatine fritte a scelta."
-                     data-name-pt="Costeletas de Cordeiro Grelhadas" data-desc-pt="Costeletas de cordeiro grelhadas. Servido com salada e arroz ou batatas fritas à escolha."
-                     data-name-el="Παϊδάκια Αρνιού Σχάρας" data-desc-el="Παϊδάκια αρνιού στη σχάρα. Σερβίρονται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν."
-                     data-name-zh="烤羊排" data-desc-zh="烤羊排。配沙拉和米饭或炸薯条（任选其一）。"
-                     data-name-zh-tw="烤羊排" data-desc-zh-tw="烤羊排。配沙拉和米飯或炸薯條（任選其一）。"
-                     data-name-ja="ラムチョップグリル" data-desc-ja="ラムチョップのグリル。サラダとライスまたはフライドポテト（お選びいただけます）付き。"
-                     data-name-ko="양갈비 구이" data-desc-ko="양갈비 구이. 샐러드와 밥 또는 감자튀김 중 선택 가능."
-                     data-name-hi="ग्रिल्ड लैम्ब चॉप्स" data-desc-hi="ग्रिल्ड लैम्ब चॉप्स। सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।"
-                     data-name-nl="Gegrilde Lamsracks" data-desc-nl="Gegrilde lamsracks. Geserveerd met salade en rijst of friet naar keuze."
-                     data-name-pl="Kotleciki Jagnięce z Grilla" data-desc-pl="Kotleciki jagnięce z grilla. Podawane z sałatką i ryżem lub frytkami do wyboru."
-                     data-name-tr="Izgara Kuzu Pirzola" data-desc-tr="Izgara kuzu pirzola. Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir."
-                     data-name-uk="Смажені баранячі відбивні" data-desc-uk="Смажені баранячі відбивні. Подається з салатом та на вибір: рис або картопля фрі."
+                     data-name-es="Chuletas de Cordero a la Plancha" data-desc-es="Chuletas de cordero a la plancha." 
+                     data-name-en="Grilled Lamb Chops" data-desc-en="Grilled lamb chops." 
+                     data-name-fr="Côtelettes d'Agneau Grillées" data-desc-fr="Côtelettes d'agneau grillées." 
+                     data-name-ar="ريش لحم الضأن المشوية" data-desc-ar="ريش لحم الضأن المشوية." 
+                     data-name-de="Gegrillte Lammkoteletts" data-desc-de="Gegrillte Lammkoteletts."
+                     data-name-ru="Жареные бараньи отбивные" data-desc-ru="Жареные бараньи отбивные."
+                     data-name-it="Costolette di agnello alla griglia" data-desc-it="Costolette di agnello alla griglia."
+                     data-name-pt="Costeletas de Cordeiro Grelhadas" data-desc-pt="Costeletas de cordeiro grelhadas."
+                     data-name-el="Παϊδάκια Αρνιού Σχάρας" data-desc-el="Παϊδάκια αρνιού στη σχάρα."
+                     data-name-zh="烤羊排" data-desc-zh="烤羊排。"
+                     data-name-zh-tw="烤羊排" data-desc-zh-tw="烤羊排。"
+                     data-name-ja="ラムチョップグリル" data-desc-ja="ラムチョップのグリル。"
+                     data-name-ko="양갈비 구이" data-desc-ko="양갈비 구이."
+                     data-name-hi="ग्रिल्ड लैम्ब चॉप्स" data-desc-hi="ग्रिल्ड लैम्ब चॉप्स।"
+                     data-name-nl="Gegrilde Lamsracks" data-desc-nl="Gegrilde lamsracks."
+                     data-name-pl="Kotleciki Jagnięce z Grilla" data-desc-pl="Kotleciki jagnięce z grilla."
+                     data-name-tr="Izgara Kuzu Pirzola" data-desc-tr="Izgara kuzu pirzola."
+                     data-name-uk="Смажені баранячі відбивні" data-desc-uk="Смажені баранячі відбивні."
                      data-price="21.00">
                     <div class="item-img"><img src="images/CHULETAS DE CORDERO.jpeg" alt="Chuletas de Cordero" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Chuletas de Cordero a la Plancha</div>
-                        <div class="item-desc">Chuletas de cordero a la plancha. Acompañados de ensalda y arroz o patatas fritas a elegir. Served with salad and your choice of rice or French fries</div>
+                        <div class="item-desc">Chuletas de cordero a la plancha.</div>
                         <div class="allergy-icons"></div>
                     </div>
                     <div class="price-add">
@@ -2836,29 +2874,29 @@
 
                                 <!-- 3. Pinchitos de Cordero -->
                 <div class="menu-item" data-id="pinchitos_cordero" 
-                     data-name-es="Pinchitos de Cordero" data-desc-es="Pinchitos de cordero a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir." 
-                     data-name-en="Grilled Lamb Skewers" data-desc-en="Grilled lamb skewers. Served with salad and your choice of rice or French fries" 
-                     data-name-fr="Brochettes d'Agneau" data-desc-fr="Brochettes d'agneau grillées. Servi avec salade et riz ou frites au choix." 
-                     data-name-ar="أسياخ لحم الضأن المشوية" data-desc-ar="أسياخ لحم الضأن المشوية. تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
-                     data-name-de="Lammspieße" data-desc-de="Gegrillte Lammspieße. Serviert mit Salat und Reis oder Pommes frites nach Wahl."
-                     data-name-ru="Шашлык из ягненка" data-desc-ru="Шашлык из ягненка на гриле. Подается с салатом и на выбор: рис или картофель фри."
-                     data-name-it="Spiedini di agnello" data-desc-it="Spiedini di agnello alla griglia. Servito con insalata e riso o patatine fritte a scelta."
-                     data-name-pt="Espetadas de Cordeiro" data-desc-pt="Espetadas de cordeiro grelhadas. Servido com salada e arroz ou batatas fritas à escolha."
-                     data-name-el="Σουβλάκια Αρνιού" data-desc-el="Σουβλάκια αρνιού στη σχάρα. Σερβίρονται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν."
-                     data-name-zh="羊肉串" data-desc-zh="烤羊肉串。配沙拉和米饭或炸薯条（任选其一）。"
-                     data-name-zh-tw="羊肉串" data-desc-zh-tw="烤羊肉串。配沙拉和米飯或炸薯條（任選其一）。"
-                     data-name-ja="ラム串グリル" data-desc-ja="ラム串のグリル。サラダとライスまたはフライドポテト（お選びいただけます）付き。"
-                     data-name-ko="양고기 구이 꼬치" data-desc-ko="양고기 구이 꼬치. 샐러드와 밥 또는 감자튀김 중 선택 가능."
-                     data-name-hi="ग्रिल्ड लैम्ब स्क्यूअर्स" data-desc-hi="ग्रिल्ड लैम्ब स्क्यूअर्स। सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।"
-                     data-name-nl="Lamsvleesspiesen" data-desc-nl="Gegrilde lamsvleesspiesen. Geserveerd met salade en rijst of friet naar keuze."
-                     data-name-pl="Szaszłyki Jagnięce" data-desc-pl="Szaszłyki jagnięce z grilla. Podawane z sałatką i ryżem lub frytkami do wyboru."
-                     data-name-tr="Izgara Kuzu Şiş" data-desc-tr="Izgara kuzu şiş. Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir."
-                     data-name-uk="Шашлик з ягнятини" data-desc-uk="Шашлик з ягнятини на грилі. Подається з салатом та на вибір: рис або картопля фрі."
+                     data-name-es="Pinchitos de Cordero" data-desc-es="Pinchitos de cordero a la parrilla." 
+                     data-name-en="Grilled Lamb Skewers" data-desc-en="Grilled lamb skewers." 
+                     data-name-fr="Brochettes d'Agneau" data-desc-fr="Brochettes d'agneau grillées." 
+                     data-name-ar="أسياخ لحم الضأن المشوية" data-desc-ar="أسياخ لحم الضأن المشوية." 
+                     data-name-de="Lammspieße" data-desc-de="Gegrillte Lammspieße."
+                     data-name-ru="Шашлык из ягненка" data-desc-ru="Шашлык из ягненка на гриле."
+                     data-name-it="Spiedini di agnello" data-desc-it="Spiedini di agnello alla griglia."
+                     data-name-pt="Espetadas de Cordeiro" data-desc-pt="Espetadas de cordeiro grelhadas."
+                     data-name-el="Σουβλάκια Αρνιού" data-desc-el="Σουβλάκια αρνιού στη σχάρα."
+                     data-name-zh="羊肉串" data-desc-zh="烤羊肉串。"
+                     data-name-zh-tw="羊肉串" data-desc-zh-tw="烤羊肉串。"
+                     data-name-ja="ラム串グリル" data-desc-ja="ラム串のグリル。"
+                     data-name-ko="양고기 구이 꼬치" data-desc-ko="양고기 구이 꼬치."
+                     data-name-hi="ग्रिल्ड लैम्ब स्क्यूअर्स" data-desc-hi="ग्रिल्ड लैम्ब स्क्यूअर्स।"
+                     data-name-nl="Lamsvleesspiesen" data-desc-nl="Gegrilde lamsvleesspiesen."
+                     data-name-pl="Szaszłyki Jagnięce" data-desc-pl="Szaszłyki jagnięce z grilla."
+                     data-name-tr="Izgara Kuzu Şiş" data-desc-tr="Izgara kuzu şiş."
+                     data-name-uk="Шашлик з ягнятини" data-desc-uk="Шашлик з ягнятини на грилі."
                      data-price="19.00">
                     <div class="item-img"><img src="images/PINCHITOS CORDERO CON ARROZ.jpeg" alt="Pinchitos de Cordero" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Pinchitos de Cordero</div>
-                        <div class="item-desc">Pinchitos de cordero a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir. Served with salad and your choice of rice or French fries</div>
+                        <div class="item-desc">Pinchitos de cordero a la parrilla.</div>
                         <div class="allergy-icons"></div>
                     </div>
                     <div class="price-add">
@@ -2869,29 +2907,29 @@
 
                 <!-- 4. Pinchitos de Kefta (Ternera Picada) -->
                 <div class="menu-item" data-id="pinchitos_kefta" 
-                     data-name-es="Pinchitos de Kefta (Ternera Picada)" data-desc-es="Pinchitos de kefta (ternera picada) a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir." 
-                     data-name-en="Grilled Beef Kefta Skewers" data-desc-en="Grilled beef kefta skewers (minced beef). Served with salad and your choice of rice or French fries" 
-                     data-name-fr="Brochettes de Kefta (Bœuf Haché)" data-desc-fr="Brochettes de kefta grillées (bœuf haché). Servi avec salade et riz ou frites au choix." 
-                     data-name-ar="أسياخ الكفتة المشوية" data-desc-ar="أسياخ الكفتة المشوية (لحم بقري مفروم). تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
-                     data-name-de="Rindfleisch-Keften-Spieße" data-desc-de="Gegrillte Rindfleisch-Keften-Spieße (Hackfleisch). Serviert mit Salat und Reis oder Pommes frites nach Wahl."
-                     data-name-ru="Шашлык из кефты (говяжий фарш)" data-desc-ru="Шашлык из кефты на гриле (говяжий фарш). Подается с салатом и на выбор: рис или картофель фри."
-                     data-name-it="Spiedini di Kefta (Manzo Macinato)" data-desc-it="Spiedini di kefta alla griglia (carne macinata). Servito con insalata e riso o patatine fritte a scelta."
-                     data-name-pt="Espetadas de Kefta (Carne de Vaca Picada)" data-desc-pt="Espetadas de kefta grelhadas (carne picada). Servido com salada e arroz ou batatas fritas à escolha."
-                     data-name-el="Σουβλάκια Κέφτε (Κιμάς Μοσχαρίσιος)" data-desc-el="Σουβλάκια κέφτε (κιμάς μοσχαρίσιος) στη σχάρα. Σερβίρονται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν."
-                     data-name-zh="烤牛肉科夫塔肉串" data-desc-zh="烤牛肉科夫塔肉串（碎牛肉）。配沙拉和米饭或炸薯条（任选其一）。"
-                     data-name-zh-tw="烤牛肉科夫塔肉串" data-desc-zh-tw="烤牛肉科夫塔肉串（碎牛肉）。配沙拉和米飯或炸薯條（任選其一）。"
-                     data-name-ja="ビーフケフタ串グリル" data-desc-ja="ビーフケフタ串（牛ひき肉）のグリル。サラダとライスまたはフライドポテト（お選びいただけます）付き。"
-                     data-name-ko="소고기 케프타 구이 꼬치" data-desc-ko="소고기 케프타 구이 꼬치(다진 소고기). 샐러드와 밥 또는 감자튀김 중 선택 가능."
-                     data-name-hi="ग्रिल्ड बीफ कीफ्ता स्क्यूअर्स" data-desc-hi="ग्रिल्ड बीफ कीफ्ता स्क्यूअर्स (कीमा बनाया हुआ बीफ)। सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।"
-                     data-name-nl="Gegrilde Rundvlees Kefta Spiesen" data-desc-nl="Gegrilde rundvlees kefta spiesen (gehakt). Geserveerd met salade en rijst of friet naar keuze."
-                     data-name-pl="Szaszłyki Kefta z Wołowiny" data-desc-pl="Szaszłyki kefta z wołowiny z grilla (mięso mielone). Podawane z sałatką i ryżem lub frytkami do wyboru."
-                     data-name-tr="Izgara Dana Kefta Şiş" data-desc-tr="Izgara dana kefta şiş (kıyma). Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir."
-                     data-name-uk="Шашлик з яловичої кефти" data-desc-uk="Шашлик з яловичої кефти на грилі (яловичий фарш). Подається з салатом та на вибір: рис або картопля фрі."
+                     data-name-es="Pinchitos de Kefta (Ternera Picada)" data-desc-es="Pinchitos de kefta (ternera picada) a la parrilla." 
+                     data-name-en="Grilled Beef Kefta Skewers" data-desc-en="Grilled beef kefta skewers (minced beef)." 
+                     data-name-fr="Brochettes de Kefta (Bœuf Haché)" data-desc-fr="Brochettes de kefta grillées (bœuf haché)." 
+                     data-name-ar="أسياخ الكفتة المشوية" data-desc-ar="أسياخ الكفتة المشوية (لحم بقري مفروم)." 
+                     data-name-de="Rindfleisch-Keften-Spieße" data-desc-de="Gegrillte Rindfleisch-Keften-Spieße (Hackfleisch)."
+                     data-name-ru="Шашлык из кефты (говяжий фарш)" data-desc-ru="Шашлык из кефты на гриле (говяжий фарш)."
+                     data-name-it="Spiedini di Kefta (Manzo Macinato)" data-desc-it="Spiedini di kefta alla griglia (carne macinata)."
+                     data-name-pt="Espetadas de Kefta (Carne de Vaca Picada)" data-desc-pt="Espetadas de kefta grelhadas (carne picada)."
+                     data-name-el="Σουβλάκια Κέφτε (Κιμάς Μοσχαρίσιος)" data-desc-el="Σουβλάκια κέφτε (κιμάς μοσχαρίσιος) στη σχάρα."
+                     data-name-zh="烤牛肉科夫塔肉串" data-desc-zh="烤牛肉科夫塔肉串（碎牛肉）。"
+                     data-name-zh-tw="烤牛肉科夫塔肉串" data-desc-zh-tw="烤牛肉科夫塔肉串（碎牛肉）。"
+                     data-name-ja="ビーフケフタ串グリル" data-desc-ja="ビーフケフタ串（牛ひき肉）のグリル。"
+                     data-name-ko="소고기 케프타 구이 꼬치" data-desc-ko="소고기 케프타 구이 꼬치(다진 소고기)."
+                     data-name-hi="ग्रिल्ड बीफ कीफ्ता स्क्यूअर्स" data-desc-hi="ग्रिल्ड बीफ कीफ्ता स्क्यूअर्स (कीमा बनाया हुआ बीफ)।"
+                     data-name-nl="Gegrilde Rundvlees Kefta Spiesen" data-desc-nl="Gegrilde rundvlees kefta spiesen (gehakt)."
+                     data-name-pl="Szaszłyki Kefta z Wołowiny" data-desc-pl="Szaszłyki kefta z wołowiny z grilla (mięso mielone)."
+                     data-name-tr="Izgara Dana Kefta Şiş" data-desc-tr="Izgara dana kefta şiş (kıyma)."
+                     data-name-uk="Шашлик з яловичої кефти" data-desc-uk="Шашлик з яловичої кефти на грилі (яловичий фарш)."
                      data-price="18.50">
                     <div class="item-img"><img src="images/Pinchitos kefta arroz.jpeg" alt="Pinchitos de Kefta" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Pinchitos de Kefta (Ternera Picada)</div>
-                        <div class="item-desc">Pinchitos de kefta (ternera picada) a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir. Served with salad and your choice of rice or French fries</div>
+                        <div class="item-desc">Pinchitos de kefta (ternera picada) a la parrilla.</div>
                         <div class="allergy-icons"></div>
                     </div>
                     <div class="price-add">
@@ -2902,29 +2940,29 @@
 
                 <!-- 5. Pinchitos de Pollo -->
                 <div class="menu-item" data-id="pinchitos_pollo" 
-                     data-name-es="Pinchitos de Pollo" data-desc-es="Pinchitos de pollo a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir." 
-                     data-name-en="Grilled Chicken Skewers" data-desc-en="Grilled chicken skewers. Served with salad and your choice of rice or French fries" 
-                     data-name-fr="Brochettes de Poulet" data-desc-fr="Brochettes de poulet grillées. Servi avec salade et riz ou frites au choix." 
-                     data-name-ar="أسياخ الدجاج المشوية" data-desc-ar="أسياخ الدجاج المشوية. تقدم مع سلطة وأرز أو بطاطس مقلية حسب اختيارك." 
-                     data-name-de="Hähnchenspieße" data-desc-de="Gegrillte Hähnchenspieße. Serviert mit Salat und Reis oder Pommes frites nach Wahl."
-                     data-name-ru="Шашлык из курицы" data-desc-ru="Шашлык из курицы на гриле. Подается с салатом и на выбор: рис или картофель фри."
-                     data-name-it="Spiedini di pollo" data-desc-it="Spiedini di pollo alla griglia. Servito con insalata e riso o patatine fritte a scelta."
-                     data-name-pt="Espetadas de Frango" data-desc-pt="Espetadas de frango grelhadas. Servido com salada e arroz ou batatas fritas à escolha."
-                     data-name-el="Σουβλάκια Κοτόπουλου" data-desc-el="Σουβλάκια κοτόπουλου στη σχάρα. Σερβίρονται με σαλάτα και ρύζι ή τηγανητές πατάτες κατ' επιλογήν."
-                     data-name-zh="烤鸡肉串" data-desc-zh="烤鸡肉串。配沙拉和米饭或炸薯条（任选其一）。"
-                     data-name-zh-tw="烤雞肉串" data-desc-zh-tw="烤雞肉串。配沙拉和米飯或炸薯條（任選其一）。"
-                     data-name-ja="チキン串グリル" data-desc-ja="チキン串のグリル。サラダとライスまたはフライドポテト（お選びいただけます）付き。"
-                     data-name-ko="닭고기 구이 꼬치" data-desc-ko="닭고기 구이 꼬치. 샐러드와 밥 또는 감자튀김 중 선택 가능."
-                     data-name-hi="ग्रिल्ड चिकन स्क्यूअर्स" data-desc-hi="ग्रिल्ड चिकन स्क्यूअर्स। सलाद और चावल या फ्रेंच फ्राइज़ (आपकी पसंद) के साथ परोसा जाता है।"
-                     data-name-nl="Kipspiesen" data-desc-nl="Gegrilde kipspiesen. Geserveerd met salade en rijst of friet naar keuze."
-                     data-name-pl="Szaszłyki z Kurczaka" data-desc-pl="Szaszłyki z kurczaka z grilla. Podawane z sałatką i ryżem lub frytkami do wyboru."
-                     data-name-tr="Izgara Tavuk Şiş" data-desc-tr="Izgara tavuk şiş. Salata ve seçeceğiniz pilav veya patates kızartması ile servis edilir."
-                     data-name-uk="Шашлик з курки" data-desc-uk="Шашлик з курки на грилі. Подається з салатом та на вибір: рис або картопля фрі."
+                     data-name-es="Pinchitos de Pollo" data-desc-es="Pinchitos de pollo a la parrilla." 
+                     data-name-en="Grilled Chicken Skewers" data-desc-en="Grilled chicken skewers." 
+                     data-name-fr="Brochettes de Poulet" data-desc-fr="Brochettes de poulet grillées." 
+                     data-name-ar="أسياخ الدجاج المشوية" data-desc-ar="أسياخ الدجاج المشوية." 
+                     data-name-de="Hähnchenspieße" data-desc-de="Gegrillte Hähnchenspieße."
+                     data-name-ru="Шашлык из курицы" data-desc-ru="Шашлык из курицы на гриле."
+                     data-name-it="Spiedini di pollo" data-desc-it="Spiedini di pollo alla griglia."
+                     data-name-pt="Espetadas de Frango" data-desc-pt="Espetadas de frango grelhadas."
+                     data-name-el="Σουβλάκια Κοτόπουλου" data-desc-el="Σουβλάκια κοτόπουλου στη σχάρα."
+                     data-name-zh="烤鸡肉串" data-desc-zh="烤鸡肉串。"
+                     data-name-zh-tw="烤雞肉串" data-desc-zh-tw="烤雞肉串。"
+                     data-name-ja="チキン串グリル" data-desc-ja="チキン串のグリル。"
+                     data-name-ko="닭고기 구이 꼬치" data-desc-ko="닭고기 구이 꼬치."
+                     data-name-hi="ग्रिल्ड चिकन स्क्यूअर्स" data-desc-hi="ग्रिल्ड चिकन स्क्यूअर्स।"
+                     data-name-nl="Kipspiesen" data-desc-nl="Gegrilde kipspiesen."
+                     data-name-pl="Szaszłyki z Kurczaka" data-desc-pl="Szaszłyki z kurczaka z grilla."
+                     data-name-tr="Izgara Tavuk Şiş" data-desc-tr="Izgara tavuk şiş."
+                     data-name-uk="Шашлик з курки" data-desc-uk="Шашлик з курки на грилі."
                      data-price="18.00">
                     <div class="item-img"><img src="images/PINCHITOS POLLO ARROZ.jpeg" alt="Pinchitos de Pollo" loading="lazy" /></div>
                     <div class="item-info">
                         <div class="item-name">Pinchitos de Pollo</div>
-                        <div class="item-desc">Pinchitos de pollo a la parrilla. Acompañados de ensalda y arroz o patatas fritas a elegir. Served with salad and your choice of rice or French fries</div>
+                        <div class="item-desc">Pinchitos de pollo a la parrilla.</div>
                         <div class="allergy-icons"></div>
                     </div>
                     <div class="price-add">
@@ -2936,6 +2974,64 @@
             </div>
             <!-- END PLANCHA Y PARRILLA -->
 
+<!-- ─── NOTE TRANSLATION SCRIPT ─── -->
+<script>
+(function() {
+    // Function to update all notes based on the current language
+    function updateAllNotes(lang) {
+        document.querySelectorAll('.note-text').forEach(function(el) {
+            var text = el.getAttribute('data-note-' + lang);
+            if (text) {
+                el.textContent = text;
+            }
+        });
+    }
+
+    // 1. Listen for clicks on any language selector (broad selector, works with most setups)
+    document.addEventListener('click', function(e) {
+        // Try to detect if the clicked element (or its parent) has a data-lang attribute or similar
+        var langEl = e.target.closest('[data-lang], [data-language], .lang-switch, .language-selector, [href*="lang="], [onclick*="lang"]');
+        if (langEl) {
+            // Give the site's own handler a moment to update the rest of the page
+            setTimeout(function() {
+                // Try to get the active lang from common patterns
+                var lang = langEl.getAttribute('data-lang') || 
+                           langEl.getAttribute('data-language') || 
+                           langEl.getAttribute('value') || 
+                           langEl.textContent.trim().toLowerCase().slice(0,2);
+                // Fallback: check URL query param
+                if (!lang || lang.length > 5) {
+                    var params = new URLSearchParams(window.location.search);
+                    lang = params.get('lang') || params.get('language') || 'es';
+                }
+                updateAllNotes(lang);
+            }, 80);
+        }
+    });
+
+    // 2. Also observe DOM changes: if the site's own translation logic changes the HTML lang attribute,
+    //    or if the title text changes (indicating a language switch), we update the note.
+    var lastLang = document.documentElement.lang || 'es';
+    var observer = new MutationObserver(function() {
+        var currentLang = document.documentElement.lang || 'es';
+        if (currentLang !== lastLang) {
+            lastLang = currentLang;
+            updateAllNotes(currentLang);
+        }
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+    // 3. Expose a global helper for manual calls (optional, for debugging/integration)
+    window.updateMenuNotes = updateAllNotes;
+
+    // 4. Initial run: try to detect language on page load
+    var initialLang = document.documentElement.lang || 'es';
+    // If URL has a lang param, prefer it
+    var urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('lang')) initialLang = urlParams.get('lang');
+    updateAllNotes(initialLang);
+})();
+</script>
 
             <!-- ─── POSTRES ─── -->
             <div class="menu-section" data-category="postres">
